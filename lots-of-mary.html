@@ -421,17 +421,52 @@
 			background-color: #4d4d4d;
 		}
 
-		/* ===== Compact layout ===== */
-		@media (max-width: 640px) {
+		/* ===== Mobile / touch layout ===== */
+		@media (max-width: 640px), (pointer: coarse) {
 			.page {
 				width: calc(100% - 32px);
-				padding-top: 84px;
+				padding-top: 96px;
 			}
-			.masthead h1 { font-size: 34px; }
-			.subtitle { font-size: 16px; }
-			.panel { padding: 22px 18px; border-radius: 8px; }
-			.parchment-container { height: auto; min-height: 230px; padding: 34px 22px; }
-			.answer-content p { font-size: 16px; }
+			.masthead h1 { font-size: 38px; }
+			.subtitle { font-size: 17px; }
+			.ornament { margin-top: 22px; }
+			.panel { padding: 24px 18px; border-radius: 8px; }
+			.section-label { font-size: 13px; margin-bottom: 22px; }
+			.field-label { font-size: 13px; }
+			#questionInput { height: 48px; font-size: 16px; }
+			#tossButton { height: 48px; margin-top: 16px; font-size: 22px; }
+			#resetButton { height: 40px; margin-top: 12px; font-size: 16px; }
+			.hint { font-size: 17px; }
+			.question-display { font-size: 21px; }
+			.answer-eyebrow { font-size: 12px; }
+			.parchment-container { height: auto; min-height: 310px; padding: 44px 20px; }
+			.answer-content h3 { font-size: 23px; }
+			.answer-content p { font-size: 18px; }
+			.help-btn {
+				height: 44px;
+				min-width: 44px;
+				padding: 0 16px;
+				font-size: 18px;
+				border-radius: 6px;
+			}
+			.toggle-switch {
+				top: 22px;
+				right: 96px;
+				width: 64px;
+				height: 38px;
+				border-radius: 38px;
+			}
+			.toggle-switch::before {
+				top: 3px;
+				left: 2px;
+				width: 30px;
+				height: 30px;
+			}
+			.toggle-switch.active::before { transform: translateX(28px); }
+			.toggle-switch .mode-icon { width: 17px; height: 17px; }
+			.toggle-switch .sun { right: 9px; }
+			.toggle-switch .moon { left: 9px; }
+			button, input, .help-btn, .toggle-switch { touch-action: manipulation; }
 		}
 </style>
 </head>
